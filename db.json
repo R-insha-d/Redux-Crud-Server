@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "title": " Delivery Boy Biker",
+      "company": "Balaji Enterprises",
+      "location": "Mumbai/Bombay",
+      "salary": "₹60000 - ₹129999 monthly",
+      "id": "1eb2"
+    },
+    {
+      "id": "dfca",
+      "title": "General Physician",
+      "company": "Apex Hospital",
+      "location": " Bengaluru/Bangalore Region",
+      "salary": "₹70,000 - ₹125,000 monthly"
+    },
+    {
+      "id": "8de5",
+      "title": "Cook / Chef",
+      "company": "Urban Company",
+      "location": "Work from home",
+      "salary": "₹75,000 - ₹137,000 monthly"
+    }
+  ]
+}
